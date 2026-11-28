@@ -2,6 +2,8 @@
 
 A layered C# console application that models winery operations: vineyards, wine production, pallet packaging, storage, sales, and invoices. It uses local XML persistence and includes a substantial NUnit/Moq unit test suite. The console interface and existing domain identifiers are in Serbian.
 
+![Winery Management System — Console UI, 6-Layer Architecture & 99 Passing NUnit Tests](docs/console-and-tests.png)
+
 ## Features
 
 - Sign in or register a local user with a chief oenologist (`GlavniEnolog`) or cellar master (`KelarMajstor`) role.
