@@ -1,0 +1,48 @@
+# .NET build output and tests
+**/[Bb]in/
+**/[Oo]bj/
+artifacts/
+TestResults/
+**/TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+*.binlog
+
+# IDE and user-local settings
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Generated winery data and logs (relative to the launch directory)
+**/baza/
+**/log.txt
+*.log
+
+# Local credentials and deployment settings
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.pubxml
+*.publishsettings
+
+# Temporary files and OS metadata
+*.tmp
+*.bak
+*.zip
+*.rar
+*.7z
+.DS_Store
+Thumbs.db
+Desktop.ini

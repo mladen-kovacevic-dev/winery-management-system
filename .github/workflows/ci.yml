@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - run: dotnet restore ERS_PROJEKAT.sln
+      - run: dotnet build ERS_PROJEKAT.sln --configuration Release --no-restore
+      - run: dotnet test Tests/Tests.csproj --configuration Release --no-build
