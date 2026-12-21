@@ -1,3 +1,5 @@
+> **FTN Novi Sad (PSI / E3) — Predmet:** **ERS** — *Elementi razvoja softvera*
+
 # Winery Management System
 
 A layered C# console application that models winery operations: vineyards, wine production, pallet packaging, storage, sales, and invoices. It uses local XML persistence and includes a substantial NUnit/Moq unit test suite. The console interface and existing domain identifiers are in Serbian.
